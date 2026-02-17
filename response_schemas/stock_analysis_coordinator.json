@@ -1,0 +1,18 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_type": "manager",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "status": "string",
+    "stocks_analyzed": "string",
+    "overall_sentiment": "string",
+    "top_mover": "string",
+    "top_mover_change": "string",
+    "email_status": "string",
+    "email_recipient": "string",
+    "analysis_date": "string",
+    "summary": "string",
+    "key_highlights": [{"highlight": "string"}]
+  }
+}

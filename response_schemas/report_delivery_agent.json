@@ -1,0 +1,17 @@
+{
+  "agent_name": "Report & Delivery Agent",
+  "agent_type": "sub-agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "report_summary": "string",
+    "stocks_analyzed": "string",
+    "overall_sentiment": "string",
+    "top_mover": "string",
+    "top_mover_change": "string",
+    "email_sent": "string",
+    "email_recipient": "string",
+    "report_date": "string",
+    "key_highlights": [{"highlight": "string"}]
+  }
+}

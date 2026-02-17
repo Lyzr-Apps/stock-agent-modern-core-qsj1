@@ -1,0 +1,28 @@
+{
+  "agent_name": "Market Research Agent",
+  "agent_type": "sub-agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "stocks": [{
+      "ticker": "string",
+      "company_name": "string",
+      "current_price": "string",
+      "price_change": "string",
+      "price_change_percent": "string",
+      "volume": "string",
+      "pe_ratio": "string",
+      "market_cap": "string",
+      "week_52_high": "string",
+      "week_52_low": "string",
+      "eps": "string",
+      "dividend_yield": "string",
+      "analyst_sentiment": "string",
+      "recent_news": [{"headline": "string", "summary": "string"}],
+      "sector_trend": "string",
+      "upcoming_events": "string"
+    }],
+    "market_summary": "string",
+    "analysis_timestamp": "string"
+  }
+}

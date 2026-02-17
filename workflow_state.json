@@ -1,0 +1,34 @@
+{
+  "agents": {
+    "manager": {
+      "name": "Stock Analysis Coordinator",
+      "agent_id": "6994ab67e81b0b33f3fabd03",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    },
+    "market_research": {
+      "name": "Market Research Agent",
+      "agent_id": "6994ab4014bd90046817c353",
+      "type": "sub-agent",
+      "model": "perplexity/sonar-pro",
+      "provider": "perplexity"
+    },
+    "report_delivery": {
+      "name": "Report & Delivery Agent",
+      "agent_id": "6994ab537a77c964155b7e8c",
+      "type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  },
+  "schedule": {
+    "schedule_id": "6994ab6c399dfadeac378ec4",
+    "agent_id": "6994ab67e81b0b33f3fabd03",
+    "cron_expression": "0 7 * * *",
+    "timezone": "America/New_York",
+    "description": "Daily stock analysis at 7:00 AM ET"
+  },
+  "workflow_created": true
+}

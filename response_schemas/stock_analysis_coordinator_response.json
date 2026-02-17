@@ -1,0 +1,40 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_id": "6994ab67e81b0b33f3fabd03",
+  "description": "Coordinates the daily stock analysis workflow \u2014 routes the user's stock watchlist to the research agent, receives enriched market data, passes it to the report agent, and ensures a complete analysis email is delivered",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "stocks_analyzed": "string",
+    "overall_sentiment": "string",
+    "top_mover": "string",
+    "top_mover_change": "string",
+    "email_status": "string",
+    "email_recipient": "string",
+    "analysis_date": "string",
+    "summary": "string",
+    "key_highlights": [
+      {
+        "highlight": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "status": "sample string",
+    "stocks_analyzed": "sample string",
+    "overall_sentiment": "sample string",
+    "top_mover": "sample string",
+    "top_mover_change": "sample string",
+    "email_status": "sample string",
+    "email_recipient": "sample string",
+    "analysis_date": "sample string",
+    "summary": "sample string",
+    "key_highlights": [
+      {
+        "highlight": "sample string"
+      }
+    ]
+  }
+}
